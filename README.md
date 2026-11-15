@@ -1,6 +1,6 @@
 # Dhiraj Kavuri
 
-AI engineer in Vancouver. I turn ideas into working AI products, fast: AI agents, LLM apps and full-stack software for startups and businesses.
+AI engineer in Vancouver. I build AI products that hold up with real customers, money and medical data: AI agents, LLM apps and full-stack software for startups and businesses.
 
 **30+ AI products shipped in 2026 · 7 hackathon prizes, 3 of them 1st place · Every project below has a live link or demo.**
 
